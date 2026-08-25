@@ -1,0 +1,11 @@
+# Local configuration and credentials
+.env
+
+# Runtime output containing possible personal data
+results.csv
+success_submissions/
+submission_attempts/
+
+# Python cache
+__pycache__/
+*.py[cod]
